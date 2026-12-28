@@ -1,0 +1,123 @@
+[gd_scene format=4 uid="uid://djsenduxxn84s"]
+
+[ext_resource type="Script" uid="uid://bdbpf8uwn82d6" path="res://scripts/main_menu_hud.gd" id="1_jaxt7"]
+[ext_resource type="Texture2D" uid="uid://cr3xh7218py8t" path="res://assets/backgrounds/tilemap-backgrounds_packed.png" id="2_01po0"]
+[ext_resource type="Texture2D" uid="uid://cpswuxmrovac3" path="res://assets/sprites/simplicity_title.png" id="2_title"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tutt2"]
+texture = ExtResource("2_01po0")
+texture_region_size = Vector2i(24, 24)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+6:1/0 = 0
+5:0/0 = 0
+4:0/0 = 0
+3:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+7:1/0 = 0
+7:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_menu"]
+tile_size = Vector2i(24, 24)
+sources/1 = SubResource("TileSetAtlasSource_tutt2")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x4qnq"]
+bg_color = Color(0.18039216, 0.6862745, 1, 1)
+border_width_left = 100
+border_width_top = 100
+border_width_right = 100
+border_width_bottom = 100
+border_color = Color(0.1882353, 1, 0.99607843, 1)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="FontVariation" id="FontVariation_lbhrr"]
+
+[sub_resource type="FontVariation" id="FontVariation_p57ef"]
+
+[sub_resource type="FontVariation" id="FontVariation_iywne"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=1176658473]
+layer = 30
+script = ExtResource("1_jaxt7")
+
+[node name="MenuBackground" type="TileMapLayer" parent="." unique_id=1967824322]
+z_index = -99
+y_sort_enabled = true
+scale = Vector2(10, 10)
+tile_map_data = PackedByteArray("AAAAAP//AQAEAAAAAAABAP//AQAFAAAAAAACAP//AQAEAAAAAAADAP//AQAFAAAAAAAEAP//AQAEAAAAAAAFAP//AQAFAAAAAAAGAP//AQAEAAAAAAAHAP//AQAFAAAAAAAIAP//AQAEAAAAAAAJAP//AQAFAAAAAAAKAP//AQAEAAAAAAALAP//AQAFAAAAAAAMAP//AAAAAAYAAAANAP//AAAAAAYAAAAOAP//AAAAAAYAAAAPAP//AAAAAAYAAAAQAP//AAAAAAYAAAARAP//AAAAAAYAAAASAP//AAAAAAYAAAATAP//AAAAAAYAAAAAAAAAAQAEAAAAAAABAAAAAQAFAAAAAAACAAAAAQAEAAAAAAADAAAAAQAFAAAAAAAEAAAAAQAEAAAAAAAFAAAAAQAFAAAAAAAGAAAAAQAEAAAAAAAHAAAAAQAFAAAAAAAIAAAAAQAEAAAAAAAJAAAAAQAEAAAAAAAKAAAAAQAEAAAAAAALAAAAAQAFAAAAAAAMAAAAAAAAAAYAAAANAAAAAAAAAAYAAAAOAAAAAAAAAAYAAAAPAAAAAAAAAAYAAAAQAAAAAAAAAAYAAAARAAAAAAAAAAYAAAASAAAAAAAAAAYAAAATAAAAAAAAAAYAAAAAAAEAAQAEAAEAAAABAAEAAQAFAAEAAAACAAEAAQAEAAEAAAADAAEAAQAFAAEAAAAEAAEAAQAEAAEAAAAFAAEAAQAFAAEAAAAGAAEAAQAEAAEAAAAHAAEAAQAFAAEAAAAIAAEAAQAEAAEAAAAJAAEAAQAEAAEAAAAKAAEAAQAEAAEAAAALAAEAAQAFAAEAAAAMAAEAAAACAAYAAAANAAEAAAACAAYAAAAOAAEAAAACAAYAAAAPAAEAAAACAAYAAAAQAAEAAAACAAYAAAARAAEAAAACAAYAAAASAAEAAAACAAYAAAATAAEAAAACAAYAAAD8/wAAAQAEAAAAAAD8/wEAAQAEAAEAAAD8/wIAAQAEAAIAAAD9/wAAAQAFAAAAAAD9/wEAAQAFAAEAAAD9/wIAAQAFAAIAAAD+/wAAAQAEAAAAAAD+/wEAAQAEAAEAAAD+/wIAAQAEAAIAAAD//wAAAQAFAAAAAAD//wEAAQAFAAEAAAD//wIAAQAFAAIAAAAAAAIAAQAEAAIAAAABAAIAAQAFAAIAAAACAAIAAQAEAAIAAAADAAIAAQAFAAIAAAAEAAIAAQAEAAIAAAAFAAIAAQAFAAIAAAAGAAIAAQAEAAIAAAAHAAIAAQAFAAIAAAAIAAIAAQAEAAIAAAAJAAIAAQAEAAIAAAD7/wAAAQAFAAAAAAD7/wEAAQAFAAEAAAD7/wIAAQAFAAIAAAD6/wAAAQAEAAAAAAD6/wEAAQAEAAEAAAD6/wIAAQAEAAIAAAAKAAIAAQAEAAIAAAALAAIAAQAFAAIAAAD6////AQAEAAAAAAD7////AQAFAAAAAAD8////AQAEAAAAAAD9////AQAFAAAAAAD+////AQAEAAAAAAD/////AQAFAAAAAAD6//7/AQAEAAAAAAD7//7/AQAFAAAAAAD8//7/AQAEAAAAAAD9//7/AQAFAAAAAAD+//7/AQAEAAAAAAD///7/AQAFAAAAAAAAAP7/AQAEAAAAAAABAP7/AQAFAAAAAAACAP7/AQAEAAAAAAADAP7/AQAFAAAAAAAEAP7/AQAEAAAAAAAFAP7/AQAFAAAAAAAGAP7/AQAEAAAAAAAHAP7/AQAFAAAAAAAIAP7/AQAEAAAAAAAJAP7/AQAFAAAAAAAKAP7/AQAEAAAAAAALAP7/AQAFAAAAAAD6/wMAAQAEAAIAAAD7/wMAAQAFAAIAAAD8/wMAAQAEAAIAAAD9/wMAAQAFAAIAAAD+/wMAAQAEAAIAAAD//wMAAQAFAAIAAAAAAAMAAQAEAAIAAAABAAMAAQAFAAIAAAACAAMAAQAEAAIAAAADAAMAAQAFAAIAAAAEAAMAAQAEAAIAAAAFAAMAAQAFAAIAAAAGAAMAAQAEAAIAAAAHAAMAAQAFAAIAAAAIAAMAAQAEAAIAAAAJAAMAAQAFAAIAAAAKAAMAAQAEAAIAAAALAAMAAQAFAAIAAAAKAAQAAQAEAAIAAAALAAQAAQAFAAIAAAAIAAQAAQAEAAIAAAAJAAQAAQAFAAIAAAAGAAQAAQAEAAIAAAAHAAQAAQAFAAIAAAAEAAQAAQAEAAIAAAAFAAQAAQAFAAIAAAACAAQAAQAEAAIAAAADAAQAAQAFAAIAAAAAAAQAAQAEAAIAAAABAAQAAQAFAAIAAAD+/wQAAQAEAAIAAAD//wQAAQAFAAIAAAD8/wQAAQAEAAIAAAD9/wQAAQAFAAIAAAD6/wQAAQAEAAIAAAD7/wQAAQAFAAIAAAA=")
+tile_set = SubResource("TileSet_menu")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=2091636943]
+self_modulate = Color(0.5703942, 0.89572155, 0.9099457, 1)
+custom_minimum_size = Vector2(720, 520)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_x4qnq")
+
+[node name="VBox" type="VBoxContainer" parent="Panel" unique_id=54908172]
+modulate = Color(0.43529412, 0.89411765, 0.89411765, 1)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.5, 1.5)
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="StartButton" type="Button" parent="Panel/VBox" unique_id=1673236758]
+custom_minimum_size = Vector2(260, 70)
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_lbhrr")
+theme_override_font_sizes/font_size = 28
+text = "Start Game"
+
+[node name="ContinueButton" type="Button" parent="Panel/VBox" unique_id=-681376022]
+custom_minimum_size = Vector2(260, 70)
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_p57ef")
+theme_override_font_sizes/font_size = 28
+text = "Continue Level"
+
+[node name="SettingsButton" type="Button" parent="Panel/VBox" unique_id=790855857]
+custom_minimum_size = Vector2(260, 70)
+layout_mode = 2
+theme_override_fonts/font = SubResource("FontVariation_iywne")
+theme_override_font_sizes/font_size = 28
+text = "Settings"
+
+[node name="simplicity_title" type="TextureRect" parent="." unique_id=756957778]
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = -647.0
+offset_top = -87.0
+offset_right = -647.0
+offset_bottom = 91.0
+grow_horizontal = 2
+scale = Vector2(2, 2)
+size_flags_horizontal = 4
+texture = ExtResource("2_title")
+stretch_mode = 5

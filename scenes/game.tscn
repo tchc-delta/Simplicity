@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://game0001"]
+
+[ext_resource type="Script" uid="uid://cnr6vh5injxs4" path="res://scripts/game.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://player0001" path="res://scenes/player/player.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://ch3eu1tx12twp" path="res://scenes/huds/hud.tscn" id="3"]
+
+[node name="Game" type="Node" unique_id=1399993951]
+script = ExtResource("1")
+
+[node name="Player" parent="." unique_id=1823077743 instance=ExtResource("2")]
+position = Vector2(160, 800)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=466451973]
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0
+
+[node name="HUD" parent="." unique_id=523467836 instance=ExtResource("3")]

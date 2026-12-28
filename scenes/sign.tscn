@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://sign0001"]
+
+[ext_resource type="Script" uid="uid://b8eb2h035wnl2" path="res://scripts/sign.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(48, 48)
+
+[node name="Sign" type="Area2D" unique_id=1716639254]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=753458820]
+shape = SubResource("shape")

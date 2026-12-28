@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://ctticum4en8mn"]
+
+[ext_resource type="Script" uid="uid://dutb8lvlixdgd" path="res://scripts/settings_hud.gd" id="1_gqwwc"]
+[ext_resource type="Texture2D" uid="uid://dje8e1x12kjny" path="res://assets/sprites/button_audio.png" id="2_lfyqa"]
+[ext_resource type="Texture2D" uid="uid://bjkyt8d8aepq8" path="res://assets/sprites/button_hitbox.png" id="3_y678l"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0slyg"]
+bg_color = Color(0.0627451, 0, 0.43529412, 0.34117648)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.35, 0.35, 0.35, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="FontVariation" id="FontVariation_es1kb"]
+
+[sub_resource type="FontVariation" id="FontVariation_v2u5t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_optp8"]
+bg_color = Color(0.4745543, 0.71194106, 1, 0.96862745)
+border_width_left = 50
+border_width_top = 50
+border_width_right = 50
+border_width_bottom = 50
+border_color = Color(0.9213061, 0.56881225, 1.7686467, 0.56078434)
+border_blend = true
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_keybinds_darkgrey"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.23427615, 0.8303569, 0.94455326, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.4745098, 0.7176471, 0.99607843, 1)
+border_blend = true
+corner_radius_top_left = 1
+corner_radius_top_right = 1
+corner_radius_bottom_right = 1
+corner_radius_bottom_left = 1
+
+[node name="SettingsHUD" type="CanvasLayer" unique_id=986570593]
+layer = 25
+script = ExtResource("1_gqwwc")
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=1498639771]
+self_modulate = Color(0.31560296, 0.6365441, 0.91885626, 1)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_0slyg")
+
+[node name="VBox" type="VBoxContainer" parent="Panel" unique_id=1042264642]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="ToggleRow" type="HBoxContainer" parent="Panel/VBox" unique_id=52558575]
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="AudioButton" type="Button" parent="Panel/VBox/ToggleRow" unique_id=716547740]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+
+[node name="AudioIcon" type="TextureRect" parent="Panel/VBox/ToggleRow/AudioButton" unique_id=2143565388]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(3, 3)
+mouse_filter = 2
+texture = ExtResource("2_lfyqa")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="HitboxButton" type="Button" parent="Panel/VBox/ToggleRow" unique_id=128564088]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+
+[node name="HitboxIcon" type="TextureRect" parent="Panel/VBox/ToggleRow/HitboxButton" unique_id=129416938]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.5, 1.5)
+mouse_filter = 2
+texture = ExtResource("3_y678l")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MenuButton" type="Button" parent="Panel/VBox" unique_id=436300648]
+custom_minimum_size = Vector2(260, 56)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6201344, 0.93387717, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_es1kb")
+theme_override_font_sizes/font_size = 20
+text = "Back to Menu"
+
+[node name="KeybindsButton" type="Button" parent="Panel/VBox" unique_id=907338982]
+custom_minimum_size = Vector2(260, 56)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5803922, 0.85882354, 0.91764706, 1)
+theme_override_fonts/font = SubResource("FontVariation_v2u5t")
+theme_override_font_sizes/font_size = 20
+text = "View Keybinds"
+
+[node name="KeybindsPopup" type="PanelContainer" parent="." unique_id=1833720522]
+visible = false
+custom_minimum_size = Vector2(420, 360)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -220.0
+offset_right = 250.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_optp8")
+
+[node name="Scroll" type="ScrollContainer" parent="KeybindsPopup" unique_id=1319387678]
+custom_minimum_size = Vector2(400, 340)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_pivot_ratio = Vector2(0, 0)
+theme_override_colors/scroll_hint_vertical_color = Color(0.54816455, 0.5481646, 0.5481646, 1)
+theme_override_colors/scroll_hint_horizontal_color = Color(1, 1, 1, 1)
+
+[node name="KeybindsList" type="RichTextLabel" parent="KeybindsPopup/Scroll" unique_id=1291725126]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/default_color = Color(0, 0, 0.41568628, 1)
+theme_override_font_sizes/normal_font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_keybinds_darkgrey")
+text = "[key]	[key_name]
+________________________________________________________
+A	Move_Left
+S-(on_the_ground) Block
+S-(in_the_air) Block&Crouch
+W Jump
+D Move_Right
+Spacebar	Slash
+Shift	Dash
+E	Laser
+M	Pause_Game
+"
+fit_content = true
+autowrap_mode = 0
+tab_size = 15
+horizontal_alignment = 3
+
+[node name="KeybindsCloseButton" type="Button" parent="." unique_id=286163595]
+visible = false
+custom_minimum_size = Vector2(32, 32)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 216.0
+offset_top = -220.0
+offset_right = 248.0
+offset_bottom = -188.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+text = "X"
