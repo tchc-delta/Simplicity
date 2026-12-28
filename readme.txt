@@ -1,5 +1,4 @@
 Group 24 - Tse Cheuk Hei
-SID: 1155236272
 CSCI4120 Project Simplicity - v1.7 Build
 ========================================
 
@@ -345,4 +344,3 @@ KNOWN SIMPLIFICATIONS
   Square/Pentagon 12x 64x64.
 - level3_normal.mp3 is synthesized in-repo (no upload for it existed);
   regenerate with scripts/gen_level3_music.py outside the project.
-- sorry i resubmit late despite my first few attempts are on time. I just couldn't convince myself to present a worse version of my game when i know i only need a bit more time to improve it.
